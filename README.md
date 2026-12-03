@@ -1,7 +1,7 @@
 #!/bin/bash 
 
 # Creating users
-eacho "Creating users"
+echo "Creating users"
 sudo useradd-m "useruno"
 sudo useradd-m "userdos"
 sudo useradd-m "usertres"
