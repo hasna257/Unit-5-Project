@@ -25,7 +25,7 @@ sudo rm -rf /home/usertres/*
 
 # Create homework1 file
 echo "My answers"
-sudo tee /home/useruno/homework/homework 
+sudo tee/home/useruno/homework/homework 
 My answers
 EOF
 echo "homework1 file created successfully"
